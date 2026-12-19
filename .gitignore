@@ -1,0 +1,14 @@
+# WPuQ data: too large for GitHub, download it from Zenodo (see README)
+data/
+
+# created by the notebook and the backtest
+output/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
